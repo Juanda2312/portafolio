@@ -523,6 +523,13 @@
   transition: color 0.2s ease;
 }
 
+.chip-list li i.tag-glyph {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-style: normal;
+  font-weight: 700;
+}
+
 .chip-list li i.devicon-vercel-original.colored,
 .tag-list li i.devicon-vercel-original.colored {
   color: #fff;
@@ -560,6 +567,13 @@
 .tag-list li i {
   font-size: 0.95rem;
   line-height: 1;
+}
+
+.tag-list li i.tag-glyph {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-style: normal;
+  font-weight: 700;
 }
 
 .type-caret {
